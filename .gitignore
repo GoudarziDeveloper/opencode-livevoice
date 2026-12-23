@@ -1,0 +1,33 @@
+# Never publish local voice references, credentials, settings, models or backup files
+*.gguf
+*.wav
+*.mp3
+*.flac
+*.env
+.env*
+*.log
+settings.json
+config.json
+service.json
+backup-*/
+*.backup*
+*.before-*
+__pycache__/
+node_modules/
+dist/
+# Additional private/local material
+*.pem
+*.key
+*.safetensors
+*.bin
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+*.tar.gz
+*.pyc
+opencode.json
+opencode.jsonc
+auth.json
+credentials.json
+secrets.json

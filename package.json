@@ -1,0 +1,10 @@
+{
+  "name": "opencode-livevoice",
+  "version": "0.5.0",
+  "description": "Local bilingual voice conversation for compatible legacy OpenCode Desktop GUI builds",
+  "type": "commonjs",
+  "license": "MIT",
+  "exports": {"./gui-experimental": "./gui-experimental.cjs"},
+  "scripts": {"test": "node test.cjs", "check": "node --check gui-experimental.cjs"},
+  "files": ["gui-experimental.cjs", "README.md", "README-fa.md", "LICENSE", "CHANGELOG.md", "upgrade.py", "test.cjs", "docs"]
+}
